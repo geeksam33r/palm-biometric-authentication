@@ -1,0 +1,12 @@
+{
+  "label_map": {
+    "0": "mumma",
+    "1": "nan"
+  },
+  "threshold": 0.35,
+  "img_size": [
+    128,
+    128
+  ],
+  "num_users": 2
+}
